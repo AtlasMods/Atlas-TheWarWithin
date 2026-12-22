@@ -73,5 +73,5 @@ Community translations and corrections are welcome:
 
 ## License
 
-Atlas Dragonflight is released under the GNU General Public License (GPL).
-See the license included with the addon for the full terms.
+Atlas The War Within is released under the GNU General Public License (GPL), version 2 or
+(at your option) any later version. See the `LICENSE` file for the full license text.

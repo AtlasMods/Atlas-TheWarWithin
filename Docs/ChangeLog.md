@@ -2,6 +2,10 @@
 
 # Changelog
 
+## Unreleased
+
+- The license is now stated consistently as GPL version 2 or any later version (GPL-2.0-or-later)
+
 ## v1.55.00 - 2026/12/07
 
 - Initial release of the Atlas The War Within module.
