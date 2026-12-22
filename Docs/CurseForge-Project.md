@@ -46,7 +46,7 @@ nanderson11 has joined the Atlas team and will continue to maintain this module.
 ## Bug Reports and Contributions
 
 Please use the
-[GitHub Issues page](https://github.com/arithmandar/Atlas-TheWarWithin/issues)
+[GitHub Issues page](https://github.com/AtlasMods/Atlas-TheWarWithin/issues)
 to report bugs or suggest improvements. For bug reports, include:
 
 - WoW client branch and version.
@@ -58,17 +58,17 @@ to report bugs or suggest improvements. For bug reports, include:
 
 Map corrections, translations, documentation improvements, and code
 contributions are welcome. The
-[GitHub repository](https://github.com/arithmandar/Atlas-TheWarWithin) contains
+[GitHub repository](https://github.com/AtlasMods/Atlas-TheWarWithin) contains
 the source for this module.
 
 ## Localization
 
 Community translations and corrections are welcome:
 
--- [Open a GitHub issue](https://github.com/arithmandar/Atlas-TheWarWithin/issues/new)
+- [Open a GitHub issue](https://github.com/AtlasMods/Atlas-TheWarWithin/issues/new)
   to suggest a translation or report missing or incorrect text. Include your
   locale, the current text, the proposed translation, and any relevant context.
-- [Create a pull request](https://github.com/arithmandar/Atlas-TheWarWithin/compare)
+- [Create a pull request](https://github.com/AtlasMods/Atlas-TheWarWithin/compare)
   to submit translation changes directly.
 
 ## License
